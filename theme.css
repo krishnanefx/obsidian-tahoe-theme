@@ -2891,6 +2891,14 @@ body.tahoe-no-liquid-motion :is(.view-header-nav-buttons, .view-actions, .clicka
   }
 }
 
+/* Reduce transparency (System Settings → Accessibility → Display): the most
+   tinted glass. A level you choose yourself, in Style Settings or Tahoe Glass, still wins. */
+@media (prefers-reduced-transparency: reduce) {
+  body {
+    --tahoe-glass-level: 1;
+  }
+}
+
 /* =========================================================================
    10. iPhone — iOS Liquid Glass
    ========================================================================= */

@@ -31,7 +31,7 @@
 
 ![The command palette over a note, on frosted glass, with a large search field](images/palette.png)
 
-**One glass, from Clear to Tinted.** The toolbar, menus, the command palette, notices and sheets share one glass level, which you can set with Style Settings. The command palette is Spotlight-style, with a large search field.
+**One glass, from Clear to Tinted.** The toolbar, menus, the command palette, notices and sheets share one glass level, which you can set with Style Settings. The command palette is Spotlight-style, with a large search field. With *Reduce transparency* on in macOS's Accessibility settings, the glass goes to Tinted, its most opaque level, unless you've chosen a level yourself in Style Settings or Tahoe Glass.
 
 ![With Tahoe Glass, the command palette bends the coloured callouts behind it at its edges](images/glass.png)
 
