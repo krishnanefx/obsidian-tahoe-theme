@@ -702,6 +702,14 @@ body.show-view-header {
   --graph-line: var(--tahoe-separator-strong);
 }
 
+/* The bright system red, green and orange are too pale for text on white
+   (green and orange about 2:1); light mode uses the deeper system variants. */
+.theme-light {
+  --text-error: #d70015;
+  --text-success: #248a3d;
+  --text-warning: #c93400;
+}
+
 /* =========================================================================
    2. Window & sidebars — macOS Golden Gate: edge-to-edge, colored icons
    ========================================================================= */
