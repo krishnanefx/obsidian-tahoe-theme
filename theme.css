@@ -2897,6 +2897,11 @@ body.tahoe-no-liquid-motion :is(.view-header-nav-buttons, .view-actions, .clicka
   .notice {
     animation: none;
   }
+
+  /* With "reduce motion" on, hovers and presses change at once instead of easing. */
+  body :is(button, .clickable-icon, .menu-item, .suggestion-item, .tree-item-self, .workspace-tab-header, .setting-item, .checkbox-container, input[type="checkbox"]) {
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Reduce transparency (System Settings → Accessibility → Display): the most
