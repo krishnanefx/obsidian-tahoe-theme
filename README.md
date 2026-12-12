@@ -45,11 +45,11 @@
 
 ## What it's for
 
-Tahoe is for people who'd like Obsidian to feel like a Mac app without setting anything up. Install it and that's the look: there are four options, and you don't need any of them.
+Tahoe is for people who'd like Obsidian to feel like a Mac app without setting anything up. Install it and that's the look: there are a handful of options, and you don't need any of them.
 
 ## Pairs with
 
-- **[Style Settings](https://github.com/mgmeyers/obsidian-style-settings):** set the glass level from Clear to Tinted, hide the frosted toolbar band, hide the sidebar file icons, and strike through completed tasks.
+- **[Style Settings](https://github.com/mgmeyers/obsidian-style-settings):** set the glass level from Clear to Tinted, hide the frosted toolbar band, hide the sidebar file icons, hide scrollbars, and strike through completed tasks.
 - **[Tahoe Glass](https://github.com/krishnanefx/obsidian-tahoe-glass):** real refraction for the glass, and header cards on settings pages.
 
 ## Tips

@@ -123,6 +123,11 @@ settings:
     description: Remove the edge shadows and highlights from glass surfaces
     type: class-toggle
   -
+    id: tahoe-hide-scrollbars
+    title: Hide scrollbars
+    description: Scroll without any scrollbar showing, in notes, sidebars and menus
+    type: class-toggle
+  -
     id: tahoe-large-targets
     title: Larger tap targets
     description: Taller rows and fields on iPhone and iPad
@@ -3178,6 +3183,15 @@ body.tahoe-compact-tree:not(.is-mobile) {
 }
 
 body.tahoe-hide-status-bar .status-bar {
+  display: none;
+}
+
+body.tahoe-hide-scrollbars,
+body.tahoe-hide-scrollbars * {
+  scrollbar-width: none;
+}
+
+body.tahoe-hide-scrollbars ::-webkit-scrollbar {
   display: none;
 }
 
