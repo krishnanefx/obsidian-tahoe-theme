@@ -2917,6 +2917,20 @@ body.tahoe-no-liquid-motion :is(.view-header-nav-buttons, .view-actions, .clicka
   }
 }
 
+/* Increase contrast (System Settings → Accessibility → Display): dividers and borders
+   turn stronger, so panes and fields stand out from each other. */
+@media (prefers-contrast: more) {
+  .theme-light {
+    --tahoe-separator: rgb(0 0 0 / 0.3);
+    --tahoe-separator-strong: rgb(0 0 0 / 0.5);
+  }
+
+  .theme-dark {
+    --tahoe-separator: rgb(255 255 255 / 0.35);
+    --tahoe-separator-strong: rgb(255 255 255 / 0.55);
+  }
+}
+
 /* =========================================================================
    10. iPhone — iOS Liquid Glass
    ========================================================================= */
