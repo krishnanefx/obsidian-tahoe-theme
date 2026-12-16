@@ -2915,6 +2915,15 @@ body.tahoe-no-liquid-motion :is(.view-header-nav-buttons, .view-actions, .clicka
   body {
     --tahoe-glass-level: 1;
   }
+
+  /* In a translucent window the sidebars and ribbon turn solid, so nothing shows through. */
+  body.is-translucent.theme-light:not(.is-fullscreen):not(.is-mobile) {
+    --tahoe-panel: #ececee;
+  }
+
+  body.is-translucent.theme-dark:not(.is-fullscreen):not(.is-mobile) {
+    --tahoe-panel: #29292b;
+  }
 }
 
 /* Increase contrast (System Settings → Accessibility → Display): dividers and borders
