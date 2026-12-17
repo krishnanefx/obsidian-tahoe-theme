@@ -1022,7 +1022,7 @@ body.is-focused:not(.is-mobile) .mod-sidedock .workspace-leaf.mod-active .tree-i
 }
 
 /* The file-kind badge is redundant next to a kind icon */
-body:not(.tahoe-no-tree-icons) .nav-files-container .nav-file-title:is([data-path$=".png" i], [data-path$=".jpg" i], [data-path$=".jpeg" i], [data-path$=".canvas" i], [data-path$=".base" i]) .nav-file-tag {
+body:not(.tahoe-no-tree-icons) .nav-files-container .nav-file-title:is([data-path$=".png" i], [data-path$=".jpg" i], [data-path$=".jpeg" i], [data-path$=".gif" i], [data-path$=".webp" i], [data-path$=".svg" i], [data-path$=".heic" i], [data-path$=".canvas" i], [data-path$=".base" i]) .nav-file-tag {
   display: none;
 }
 
