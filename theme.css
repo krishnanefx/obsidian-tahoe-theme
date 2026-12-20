@@ -2059,6 +2059,9 @@ body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item.is-active .verti
 [data-setting-id="tahoe-math"] { --tahoe-tile: #ff9f0a; }
 [data-setting-id="tahoe-organize"] { --tahoe-tile: #0a84ff; }
 [data-setting-id="tahoe-intelligence"] { --tahoe-tile: #bf5af2; }
+[data-setting-id="tahoe-code"] { --tahoe-tile: #5e5ce6; }
+[data-setting-id="tahoe-ocr"] { --tahoe-tile: #ff375f; }
+[data-setting-id="tahoe-pinyin"] { --tahoe-tile: #ac8e68; }
 
 /* Tahoe Intelligence wears Apple Intelligence's gradient */
 body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item[data-setting-id="tahoe-intelligence"] .vertical-tab-nav-item-icon,
