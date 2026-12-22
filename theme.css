@@ -2063,6 +2063,14 @@ body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item.is-active .verti
 [data-setting-id="tahoe-ocr"] { --tahoe-tile: #ff375f; }
 [data-setting-id="tahoe-pinyin"] { --tahoe-tile: #ac8e68; }
 
+/* Obsidian's other core plugins, which used to fall back to plain grey */
+[data-setting-id="word-count"],
+[data-setting-id="editor-status"] { --tahoe-tile: #64d2ff; }
+[data-setting-id="slash-command"] { --tahoe-tile: #ff6482; }
+[data-setting-id="markdown-importer"] { --tahoe-tile: #a2845e; }
+[data-setting-id="zk-prefixer"] { --tahoe-tile: #5ac8fa; }
+[data-setting-id="workspaces"] { --tahoe-tile: #ff6961; }
+
 /* Tahoe Intelligence wears Apple Intelligence's gradient */
 body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item[data-setting-id="tahoe-intelligence"] .vertical-tab-nav-item-icon,
 .tahoe-settings-hero[data-setting-id="tahoe-intelligence"] .tahoe-settings-hero-icon {
