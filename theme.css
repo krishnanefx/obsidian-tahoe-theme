@@ -770,6 +770,12 @@ body:not(.is-mobile) .workspace-ribbon .side-dock-ribbon-action:hover {
   color: var(--text-normal);
 }
 
+/* Pressed: the ribbon's icons darken a step further than on hover, like other buttons */
+body:not(.is-mobile) .workspace-ribbon .side-dock-ribbon-action:active {
+  background-color: var(--tahoe-fill-2);
+  color: var(--text-normal);
+}
+
 /* ---- Sidebars ---- */
 
 body:not(.is-mobile) .workspace-split.mod-sidedock {
