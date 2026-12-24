@@ -1333,6 +1333,11 @@ body:not(.is-mobile) .mod-root :is(.view-header-nav-buttons, .view-actions) .cli
   background-color: var(--tahoe-fill-3);
 }
 
+/* Pressed: the back, forward and view buttons darken a step past hover, like the ribbon's icons */
+body:not(.is-mobile) .mod-root :is(.view-header-nav-buttons, .view-actions) .clickable-icon:active {
+  background-color: var(--tahoe-fill-2);
+}
+
 body:not(.is-mobile) .mod-root :is(.view-header-nav-buttons) .clickable-icon[aria-disabled="true"] {
   color: var(--text-faint);
 }
