@@ -1261,6 +1261,11 @@ body:not(.is-mobile) .mod-root .workspace-tab-header-inner-close-button:hover {
   background-color: var(--tahoe-fill-3);
 }
 
+/* Pressed: a tab's close button darkens a step past hover */
+body:not(.is-mobile) .mod-root .workspace-tab-header-inner-close-button:active {
+  background-color: var(--tahoe-fill-2);
+}
+
 /* ---- Toolbar buttons ---- */
 
 body:not(.is-mobile) .mod-root .workspace-tab-header-container :is(.sidebar-toggle-button, .workspace-tab-header-new-tab, .workspace-tab-header-tab-list) {
@@ -1857,6 +1862,12 @@ body:not(.is-mobile) .modal > .modal-header-button {
 body:not(.is-mobile) .modal > .modal-header-button:hover {
   background-color: var(--tahoe-fill-1);
   color: var(--text-normal);
+}
+
+/* Pressed: the modal's close button darkens a step past hover */
+.modal-close-button:active,
+body:not(.is-mobile) .modal > .modal-header-button:active {
+  background-color: rgb(120 120 128 / 0.28);
 }
 
 .modal-button-container {
