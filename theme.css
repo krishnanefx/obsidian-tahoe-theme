@@ -911,6 +911,11 @@ body:not(.is-mobile) .nav-action-button.is-active {
   color: var(--text-normal);
 }
 
+/* Pressed: the file explorer's buttons darken a step past hover */
+body:not(.is-mobile) .nav-action-button:active {
+  background-color: var(--tahoe-fill-2);
+}
+
 /* Vault switcher */
 body:not(.is-mobile) .workspace-split.mod-left-split .workspace-sidedock-vault-profile {
   padding: 6px 10px 10px;
