@@ -2385,6 +2385,11 @@ body:not(.is-mobile) .status-bar-item.mod-clickable:hover {
   background-color: var(--tahoe-fill-3);
 }
 
+/* Pressed: a status bar item darkens a step past hover */
+body:not(.is-mobile) .status-bar-item.mod-clickable:active {
+  background-color: var(--tahoe-fill-2);
+}
+
 /* =========================================================================
    5. Controls
    ========================================================================= */
