@@ -2012,6 +2012,11 @@ body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item:hover:not(.is-ac
   background-color: var(--tahoe-fill-4);
 }
 
+/* Pressed: a settings tab darkens a step past hover */
+body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item:active:not(.is-active) {
+  background-color: var(--tahoe-fill-3);
+}
+
 body:not(.is-mobile) .modal.mod-settings .vertical-tab-nav-item.is-active {
   background-color: var(--interactive-accent);
   color: var(--text-on-accent);
