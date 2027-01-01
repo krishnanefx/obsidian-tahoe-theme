@@ -1567,6 +1567,11 @@ body:not(.is-mobile) .status-bar::after {
   color: var(--text-on-accent);
 }
 
+/* Pressed: a menu item darkens a step under the pointer */
+.menu-item:not(.is-disabled):not(.is-label):active {
+  background-image: linear-gradient(rgb(0 0 0 / 0.14), rgb(0 0 0 / 0.14));
+}
+
 .menu-item.is-warning:not(.is-disabled):hover,
 .menu-item.is-warning:not(.is-disabled).selected {
   background-color: var(--color-red);
